@@ -1,0 +1,1 @@
+The Gradle wrapper JAR is not bundled in this reconstructed archive. Use an installed Gradle 8.11.1 as documented in BUILD-README.md, or generate the wrapper locally with: gradle wrapper --gradle-version 8.11.1 --distribution-type bin

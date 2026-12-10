@@ -1,0 +1,41 @@
+﻿# Gradle
+.gradle/
+build/
+**/build/
+
+# Android Studio
+.idea/
+*.iml
+local.properties
+
+# Android build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Signing credentials - NEVER upload
+keystore/
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+cube_rush_Keystore.txt
+
+# Secrets
+.env
+.env.*
+secrets.properties
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Duplicate archive
+cube-rush-privacy-site.zip
