@@ -12,8 +12,8 @@
 - `compileSdk`: 36
 - `targetSdk`: 36
 - `minSdk`: 24
-- `versionCode`: 3 (release 1.3; version code 2 was already used in Google Play)
-- `versionName`: 1.3
+- `versionCode`: 4 (release 1.4; version codes 2 and 3 have already been used in Google Play)
+- `versionName`: 1.4
 - Android Gradle Plugin: 8.9.1 (requires Gradle 8.11.1 and JDK 17)
 
 ## Build prerequisites
