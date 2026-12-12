@@ -4,14 +4,45 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+
+    <!-- Clean blue-violet background: no stars or surrounding cubes. -->
     <path android:fillColor="#080B2A" android:pathData="M0,0h108v108h-108z"/>
-    <path android:fillColor="#111B52" android:pathData="M16,31 L53,12 L92,31 L92,76 L54,97 L16,76 Z"/>
-    <path android:fillColor="#13C8F5" android:pathData="M16,31 L53,12 L53,56 L16,76 Z"/>
-    <path android:fillColor="#7428E8" android:pathData="M53,12 L92,31 L92,76 L53,97 Z"/>
-    <path android:fillColor="#48E9FF" android:pathData="M16,31 L53,50 L92,31 L92,38 L53,59 L16,38 Z"/>
-    <path android:fillColor="#B7F8FF" android:pathData="M50,18 L53,16 L53,51 L20,34 Z"/>
-    <path android:fillColor="#F6A900" android:pathData="M61,23 L39,59 L53,59 L43,87 L73,49 L58,49 Z"/>
-    <path android:fillColor="#FFF5B5" android:pathData="M61,23 L48,52 L57,52 Z"/>
-    <path android:fillColor="#FFFFFF" android:pathData="M18,31 L53,13 L89,31 L53,49 Z" android:strokeColor="#FFFFFF" android:strokeWidth="1" android:strokeAlpha="0.4"/>
-    <path android:fillColor="#00000000" android:pathData="M16,31 L53,12 L92,31 L92,76 L54,97 L16,76 Z" android:strokeColor="#B9F8FF" android:strokeWidth="2.5"/>
+
+    <!-- Single dimensional cube. -->
+    <path android:fillColor="#10205D"
+        android:pathData="M12,24 L53,5 L96,24 L96,67 L54,88 L12,67 Z"/>
+    <path android:fillColor="#087FD8"
+        android:pathData="M12,24 L53,5 L53,48 L12,67 Z"/>
+    <path android:fillColor="#7026D8"
+        android:pathData="M53,5 L96,24 L96,67 L53,88 Z"/>
+    <path android:fillColor="#22D5F5"
+        android:pathData="M12,24 L53,44 L96,24 L96,32 L53,53 L12,32 Z"/>
+    <path android:fillColor="#39BFFF"
+        android:pathData="M18,25 L53,9 L53,43 Z"/>
+    <path android:fillColor="#A943F5"
+        android:pathData="M58,47 L91,31 L91,65 L58,82 Z"/>
+
+    <!-- Prominent golden lightning bolt. -->
+    <path android:fillColor="#F28A00"
+        android:pathData="M62,14 L36,49 L51,49 L40,78 L77,39 L60,39 Z"/>
+    <path android:fillColor="#FFE52B"
+        android:pathData="M62,14 L42,46 L56,46 L45,70 L70,41 L55,41 Z"/>
+    <path android:fillColor="#FFF6B5"
+        android:pathData="M62,14 L48,39 L56,39 Z"/>
+
+    <!-- Cube outline. -->
+    <path android:fillColor="#00000000"
+        android:pathData="M12,24 L53,5 L96,24 L96,67 L54,88 L12,67 Z"
+        android:strokeColor="#B9F8FF"
+        android:strokeWidth="2.2"/>
+
+    <!-- Small, legible 2048 mark beneath the cube, drawn as vector strokes. -->
+    <path android:fillColor="#00000000" android:pathData="M7,96 L7,92 C7,89 10,87 14,87 C18,87 20,89 20,91 C20,93 18,94 15,96 L7,100 L21,100"
+        android:strokeColor="#FFD52A" android:strokeWidth="3.2" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:fillColor="#00000000" android:pathData="M31,87 C26,87 24,90 24,94 C24,98 26,101 31,101 C36,101 38,98 38,94 C38,90 36,87 31,87 Z"
+        android:strokeColor="#FFD52A" android:strokeWidth="3.2" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:fillColor="#00000000" android:pathData="M50,87 L41,96 L54,96 M50,87 L50,101"
+        android:strokeColor="#FFD52A" android:strokeWidth="3.2" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:fillColor="#00000000" android:pathData="M64,87 C59,87 57,90 57,94 C57,98 59,101 64,101 C69,101 71,98 71,94 C71,90 69,87 64,87 Z M64,94 C69,94 72,96 72,98 C72,100 69,101 64,101 C59,101 57,99 57,97"
+        android:strokeColor="#FFD52A" android:strokeWidth="3.2" android:strokeLineCap="round" android:strokeLineJoin="round"/>
 </vector>
